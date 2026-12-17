@@ -1,0 +1,11 @@
+{
+  "client_id": "https://venturososol-ai.github.io/anchor-morphic-oauth/morphic-client.json",
+  "client_name": "Anchor Node Studio",
+  "redirect_uris": [
+    "http://localhost:18825/oauth/callback",
+    "http://127.0.0.1:18825/oauth/callback"
+  ],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none"
+}
